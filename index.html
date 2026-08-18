@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat dari Bim ganteng hahaha ✨</title>
+    <!-- Tailwind CSS untuk tampilan keren -->
+    <script src="https://jsdelivr.net"></script>
+    <!-- SweetAlert2 untuk pop-up gombalan interaktif -->
+    <script src="https://jsdelivr.net"></script>
+</head>
+<body class="bg-gradient-to-br from-rose-100 via-pink-200 to-red-100 min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- Musik Latar Otomatis dari Internet (Lagu Instrumen Romantis) -->
+    <audio id="laguRomantis" loop>
+        <source src="https://soundhelix.com" type="audio/mpeg">
+    </audio>
+
+    <!-- Kartu Tampilan Utama -->
+    <div class="bg-white/90 backdrop-blur-sm p-8 rounded-3xl shadow-2xl max-w-sm w-full text-center border border-white tracking-wide">
+        <div class="text-6xl my-3 animate-bounce">💌</div>
+        <h1 class="text-2xl font-extrabold text-rose-600">Ada Pesan Penting!</h1>
+        <p class="mt-3 text-slate-600 font-medium">
+            bim mengirim ini khusus untuk kamu.
+        </p>
+        
+        <!-- Tombol untuk buka gombalan & putar musik -->
+        <button onclick="bukaSurat()" class="mt-6 w-full py-3 bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white font-bold rounded-2xl shadow-lg shadow-rose-500/30 transition transform hover:-translate-y-1">
+            Buka Surat Sekarang 🌹
+        </button>
+    </div>
+
+    <script>
+        function bukaSurat() {
+            // Memutar musik otomatis saat tombol diklik
+            const musik = document.getElementById('laguRomantis');
+            musik.play();
+
+            // Rangkaian Pop-up Gombalan Interaktif
+            Swal.fire({
+                title: 'Hai Kamu... 👋',
+                text: 'Aku mau nanya sesuatu deh, jawab jujur ya?',
+                icon: 'question',
+                confirmButtonText: 'Mau nanya apa? 🤔',
+                confirmButtonColor: '#f43f5e'
+            }).then(() => {
+                Swal.fire({
+                    title: 'Coba tebak... 🧠',
+                    text: 'Kopi apa yang paling bikin bahagia di dunia ini?',
+                    confirmButtonText: 'Kopi susu? Kopi hitam? ☕',
+                    confirmButtonColor: '#f43f5e'
+                }).then(() => {
+                    Swal.fire({
+                        title: 'Bukan! 😜',
+                        text: 'Jawabannya adalah... Kopilih aku jadi pendamping hidupmu! Eaaaa~ 🤣',
+                        icon: 'success',
+                        confirmButtonText: 'Hahaha bisa aja! 🙈',
+                        confirmButtonColor: '#ec4899'
+                    }).then(() => {
+                        Swal.fire({
+                            title: 'Satu lagi ya! ☝️',
+                            text: 'Kamu tahu gak bedanya kamu sama bintang di langit?',
+                            confirmButtonText: 'Enggak tahu, apa bedanya? 🌟',
+                            confirmButtonColor: '#d946ef'
+                        }).then(() => {
+                            Swal.fire({
+                                title: 'Gini loh... ❤️',
+                                text: 'Kalau bintang ada di langit menghiasi malam, kalau kamu ada di hatiku menghiasi hari-hariku! ✨',
+                                icon: 'success',
+                                confirmButtonText: 'Gombal terus! 😂',
+                                confirmButtonColor: '#f43f5e'
+                            });
+                        });
+                    });
+                });
+            });
+        }
+    </script>
+</body>
+</html>
+
